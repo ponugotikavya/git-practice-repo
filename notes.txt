@@ -1,1 +1,2 @@
-Line 1: Git is easy
+Line 1: Git is eas
+Line 2: Git is confusing
