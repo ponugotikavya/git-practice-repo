@@ -1,2 +1,1 @@
-Line 1: Git is interesting.
-Line 2: Git is confusing
+Git is powerful and interesting.
